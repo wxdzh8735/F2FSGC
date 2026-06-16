@@ -35,6 +35,18 @@ scripts/                        # 构建脚本
 | targetSdk | 33 |
 | Root | Release 版需 Root，Demo 版无需 |
 
+## 测试环境
+
+| 项目 | 说明 |
+|------|------|
+| 设备 | 红魔 5S 国际版 |
+| 系统 | Android 11 |
+| 文件系统 | F2FS (data 分区) |
+| Kernel | 4.19.x |
+| 调试路径 | `/d/f2fs/status` |
+
+> **⚠️ 兼容性说明**：Android 12 及以上版本的系统分区普遍采用 EROFS（Enhanced Read-Only File System），该文件系统为只读设计，无法写入 GC 触发命令。因此 GC 触发功能仅适用于 Android 11 及以下且 data 分区为 F2FS 的设备。Demo 模式不受此限制。
+
 ## 构建
 
 ```bash
