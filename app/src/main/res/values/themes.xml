@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.F2FSGC" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- iOS 风格：白色背景，无标题栏 -->
+        <item name="android:colorPrimary">#FF007AFF</item>
+        <item name="android:colorPrimaryDark">#FF007AFF</item>  <!-- iOS 状态栏也用蓝色或白色 -->
+        <item name="android:colorAccent">#FF34C759</item>
+        <item name="android:windowBackground">@color/ios_bg</item>
+        <item name="android:windowLightStatusBar">true</item>   <!-- 深色图标（白底） -->
+        <!-- 去掉过度滚动光晕 -->
+        <item name="android:overScrollMode">never</item>
+    </style>
+</resources>

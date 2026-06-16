@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 渐变主按钮（蓝色渐变 + 阴影感） -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:startColor="#FF007AFF"
+        android:endColor="#FF0056CC"
+        android:angle="135"
+        android:type="linear"/>
+    <corners android:radius="14dp" />
+</shape>

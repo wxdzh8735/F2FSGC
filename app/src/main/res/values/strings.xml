@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">F2FS 状态</string>
+
+    <!-- Header -->
+    <string name="header_title">F2FS 状态</string>
+    <string name="header_badge_offline">离线</string>
+    <string name="header_badge_online">在线</string>
+    <string name="header_badge_scanning">扫描中</string>
+    <string name="header_badge_demo">演示</string>
+    <string name="subtitle">F2FS 实时监控</string>
+
+    <!-- Score -->
+    <string name="score_label">状态评分</string>
+    <string name="score_excellent">优秀</string>
+    <string name="score_good">良好</string>
+    <string name="score_fair">一般</string>
+    <string name="score_poor">较差</string>
+    <string name="score_critical">很差</string>
+    <string name="score_history_1m">1分钟前</string>
+    <string name="score_history_5m">5分钟前</string>
+    <string name="score_history_15m">15分钟前</string>
+    <string name="score_history_none">--</string>
+
+    <!-- Status card -->
+    <string name="status_initializing">初始化中...</string>
+    <string name="status_fs_probing">文件系统：探测中...</string>
+    <string name="status_root_probing">Root 权限：探测中...</string>
+    <string name="status_last_gc">上次 GC：--</string>
+    <string name="status_reclaimed">回收空间：--</string>
+    <string name="root_yes">已获取</string>
+    <string name="root_no">未获取</string>
+    <string name="val_na">不适用</string>
+    <string name="val_awaiting">等待中</string>
+    <string name="val_probing">探测中</string>
+    <string name="status_no_f2fs">未检测到 F2FS</string>
+    <string name="fs_f2fs">F2FS</string>
+    <string name="fs_ext4">EXT4</string>
+    <string name="fs_unknown">未知</string>
+    <string name="badge_f2fs">F2FS</string>
+
+    <!-- Buttons -->
+    <string name="btn_exec">执行 GC</string>
+    <string name="btn_executing">执行中</string>
+    <string name="btn_log">日志信息刷新</string>
+    <string name="btn_monitor_off">开始监控</string>
+    <string name="btn_monitor_on">停止监控</string>
+
+    <!-- Progress panel -->
+    <string name="progress_title">GC 进度</string>
+    <string name="step_sync">同步</string>
+    <string name="step_gc">回收</string>
+    <string name="step_trim">裁剪</string>
+    <string name="step_standby">准备就绪</string>
+    <string name="fmt_step_executing">阶段 %d：执行中...</string>
+    <string name="fmt_step_computing">计算回收空间...</string>
+    <string name="fmt_sync_done">同步完成（%dms）</string>
+    <string name="fmt_gc_done">回收完成（%dms）</string>
+    <string name="fmt_trim_executing">正在裁剪存储空间...</string>
+    <string name="fmt_all_complete">GC 完成 总计=%dms</string>
+    <string name="trim_no_data">无数据</string>
+
+    <!-- Metrics -->
+    <string name="metrics_title">运行指标</string>
+    <string name="stat_cycles">利用率</string>
+    <string name="stat_success">成功率</string>
+    <string name="stat_avg_ms">平均耗时</string>
+    <string name="stat_io_freed">回收空间</string>
+    <string name="stat_fstype">文件系统</string>
+    <string name="stat_root">Root 状态</string>
+    <string name="stat_dirty_pct">脏段占比</string>
+    <string name="stat_write_mb">累计写入</string>
+    <string name="stat_read_mb">累计读取</string>
+    <string name="stat_uptime">运行时长</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">数据分析</string>
+    <string name="chart_hint_latency">各阶段耗时（毫秒）</string>
+    <string name="chart_hint_success">成功率趋势</string>
+    <string name="chart_hint_diskio">磁盘 IO 分布（MB）</string>
+    <string name="chart_hint_combined">段使用率 &amp; 日志指标</string>
+    <string name="chart_awaiting">等待执行数据</string>
+    <string name="chart_tab_dirty">脏段趋势</string>
+    <string name="chart_tab_write">写入量趋势</string>
+    <string name="chart_tab_io">IO 分布</string>
+    <string name="chart_tab_block">块类型分布</string>
+
+    <!-- Log parse -->
+    <string name="log_title">系统日志解析</string>
+    <string name="log_source_sysfs">sysfs</string>
+    <string name="log_source_demo">演示</string>
+    <string name="log_source_proc">sysfs+proc</string>
+
+    <!-- Toasts / Messages -->
+    <string name="err_no_f2fs">错误：未检测到 F2FS 文件系统</string>
+    <string name="err_no_root">错误：未获取 Root 权限</string>
+    <string name="err_busy">GC 正在运行中</string>
+    <string name="err_need_f2fs_root">错误：需要 F2FS 和 Root 权限</string>
+    <string name="log_reading">正在读取系统日志...</string>
+    <string name="ok_gc_complete">GC 执行完成</string>
+    <string name="demo_toast">演示模式：使用模拟数据</string>
+    <string name="monitor_started">实时监控已启动</string>
+    <string name="monitor_stopped">实时监控已停止</string>
+
+    <!-- Chart empty states -->
+    <string name="chart_empty_awaiting">等待 GC 执行</string>
+    <string name="chart_empty_no_history">暂无历史记录</string>
+    <string name="chart_empty_no_diskio">无磁盘 IO 数据</string>
+    <string name="chart_empty_parse_log">请先解析日志</string>
+
+    <!-- Demo -->
+    <string name="demo_indicator">演示模式</string>
+    <string name="demo_status">演示模式 | 模拟 F2FS 数据</string>
+</resources>

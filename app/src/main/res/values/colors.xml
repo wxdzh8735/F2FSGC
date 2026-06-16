@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- iOS 调色板 -->
+    <color name="ios_blue">#FF007AFF</color>
+    <color name="ios_blue_dark">#FF0056CC</color>
+    <color name="ios_green">#FF34C759</color>
+    <color name="ios_orange">#FFFF9500</color>
+    <color name="ios_red">#FFFF3B30</color>
+    <color name="ios_gray">#FF8E8E93</color>
+    <color name="ios_gray2">#FFAEAEB2</color>
+    <color name="ios_gray5">#FFE5E5EA</color>
+    <color name="ios_gray6">#FFF2F2F7</color>
+    <color name="ios_white">#FFFFFFFF</color>
+    <color name="ios_label">#FF000000</color>
+    <color name="ios_label2">#FF3C3C43</color>
+    <color name="ios_bg">#FFF2F2F7</color>
+    <color name="ios_card">#FFFFFFFF</color>
+
+    <!-- 兼容旧代码 -->
+    <color name="colorPrimary">#FF007AFF</color>
+    <color name="colorPrimaryDark">#FF0056CC</color>
+    <color name="colorAccent">#FF34C759</color>
+    <color name="colorBackground">#FFF2F2F7</color>
+</resources>
